@@ -1291,7 +1291,7 @@ def walking_route():
         }, 500
 
     ors_url = (
-        "https://api.openrouteservice.org/"
+        "https://api.heigit.org/openrouteservice/"
         "v2/directions/foot-walking/geojson"
     )
 
