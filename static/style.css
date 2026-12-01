@@ -747,6 +747,20 @@ button:disabled {
   color: #6b7280;
 }
 
+/* Stack home search filters on smaller screens and touch-first devices. */
+
+@media (max-width: 1024px), (pointer: coarse) {
+  .filter-buttons {
+    flex-direction: column;
+    width: min(100%, 300px);
+    margin-inline: auto;
+  }
+
+  .filter-button {
+    min-height: 48px;
+  }
+}
+
 /* Mobile */
 
 @media (max-width: 768px) {
@@ -782,11 +796,10 @@ button:disabled {
 
   .filter-buttons {
     gap: 8px;
-    margin: 16px 0 24px;
+    margin-block: 16px 24px;
   }
 
   .filter-button {
-    flex: 0 1 108px;
     min-width: 0;
     padding: 10px 7px;
     font-size: 0.9rem;
@@ -869,14 +882,5 @@ button:disabled {
 
   #walkingRoute.walking-route-result {
     font-size: 0.88rem;
-  }
-
-  .filter-buttons {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .filter-button {
-    width: 100%;
   }
 }
