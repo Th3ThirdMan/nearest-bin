@@ -41,11 +41,11 @@
 
     <link
       rel="stylesheet"
-      href="{{ url_for('static', filename='style.css', v='22') }}"
+      href="{{ url_for('static', filename='style.css', v='23') }}"
     />
   </head>
 
-  <body>
+  <body{% if not nearest_bin and not error_message %} class="home-screen"{% endif %}>
     <main class="container">
       <header class="app-header">
         <a class="brand-home-link" href="/" aria-label="FindMyBin home">
@@ -261,13 +261,13 @@
     </script>
     {% endif %}
 
-    <script src="{{ url_for('static', filename='js/app.js', v='22') }}"></script>
+    <script src="{{ url_for('static', filename='js/app.js', v='23') }}"></script>
 
     <script>
       if ("serviceWorker" in navigator) {
         window.addEventListener("load", function () {
           navigator.serviceWorker
-            .register("/static/service-worker.js?v=22", {
+            .register("/static/service-worker.js?v=23", {
               updateViaCache: "none",
             })
             .then(function (registration) {

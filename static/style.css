@@ -884,3 +884,48 @@ button:disabled {
     font-size: 0.88rem;
   }
 }
+
+/* Keep the home search controls in view on short landscape screens. */
+@media (orientation: landscape) and (max-height: 700px) and (max-width: 1024px),
+       (orientation: landscape) and (max-height: 700px) and (pointer: coarse) {
+  .home-screen {
+    padding-block:
+      calc(8px + env(safe-area-inset-top))
+      calc(8px + env(safe-area-inset-bottom));
+  }
+
+  .home-screen .container {
+    padding-block: 14px;
+  }
+
+  .home-screen .logo {
+    width: 48px;
+  }
+
+  .home-screen .brand-title {
+    font-size: 2rem;
+  }
+
+  .home-screen .subtitle {
+    margin: 8px 0 0;
+    font-size: 1rem;
+  }
+
+  .home-screen .subtitle br {
+    display: none;
+  }
+
+  .home-screen .filter-buttons {
+    gap: 6px;
+    margin-block: 8px 12px;
+  }
+
+  .home-screen .manual-search-toggle {
+    min-height: 44px;
+    margin-block-start: 4px;
+  }
+
+  .home-screen .site-footer {
+    margin-top: 10px;
+  }
+}

@@ -1,5 +1,5 @@
-const CACHE_NAME = "findmybin-v22";
-const ASSET_VERSION = "22";
+const CACHE_NAME = "findmybin-v23";
+const ASSET_VERSION = "23";
 
 const APP_SHELL = [
   "/",
